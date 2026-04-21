@@ -1,0 +1,16 @@
+body {
+    background-color: #f8f8f5;
+}
+
+h1 {
+    color: #393;
+}
+
+.table-dark th {
+    background-color: red !important;
+    color: black;
+}
+
+button {
+    margin: 3px;
+}
